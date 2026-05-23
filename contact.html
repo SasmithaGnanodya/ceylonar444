@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ceylonar B2B Solutions</title>
+    <meta name="description" content="Reach out to Ceylonar B2B Solutions to consult with our lead system engineers and schedule a custom system design consultation.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="ceylonar logo.png">
+</head>
+<body>
+    <!-- Fixed Interactive Full-Screen Particle Background -->
+    <div class="fixed-background-container">
+        <canvas id="logo-canvas"></canvas>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container-link">
+                <img src="ceylonar logo.png" alt="Ceylonar B2B Solutions Logo" class="header-logo-img">
+                <div class="logo">
+                    <span class="logo-text"><span class="logo-accent">C</span>eylonar</span>
+                    <span class="logo-sub">B2B Solutions</span>
+                </div>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="calendar.html" class="nav-link">Media Calendar</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="why-us.html" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-glow">Get Started</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact & Consultation Section -->
+    <section class="section contact-page-section">
+        <div class="container contact-container">
+            <div class="contact-info scroll-reveal">
+                <span class="badge"><i data-lucide="mail"></i> Let's Connect</span>
+                <h2 class="contact-title">Let's Build Something <span class="gradient-text">Exceptional</span></h2>
+                <p class="contact-text">
+                    Whether you need a fully automated AI video campaign system, a custom corporate CRM/ERP, or a bespoke web platform, we are ready to accelerate your engineering timeline.
+                </p>
+                
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="detail-icon"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h6>Email Us Directly</h6>
+                            <p>solutions@ceylonar.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="detail-icon"><i data-lucide="globe"></i></div>
+                        <div>
+                            <h6>Operational Hours</h6>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM EST</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Glassmorphic Form -->
+            <div class="contact-form-wrapper scroll-reveal delay-1">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="contact-name" class="form-input" placeholder=" " required autocomplete="name">
+                            <label for="contact-name" class="form-label">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contact-email" class="form-input" placeholder=" " required autocomplete="email">
+                            <label for="contact-email" class="form-label">Work Email</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <select id="contact-interest" class="form-input" required>
+                            <option value="" disabled selected hidden></option>
+                            <option value="ai-video">AI Video Creations & Media Calendar</option>
+                            <option value="software">Software & Custom Business Systems</option>
+                            <option value="mvp">MVP Launch</option>
+                            <option value="ai-saas">AIaaS / SaaS Solutions</option>
+                            <option value="web-custom">User Customized Web Solutions</option>
+                        </select>
+                        <label for="contact-interest" class="form-label select-label">Primary Requirement</label>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="contact-message" class="form-input form-textarea" placeholder=" " required></textarea>
+                        <label for="contact-message" class="form-label">Tell us about your project goals...</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="btn-submit-form">
+                        <span>Send Message</span>
+                        <i data-lucide="send"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="success-overlay" id="success-overlay">
+        <div class="success-modal">
+            <div class="success-icon"><i data-lucide="check"></i></div>
+            <h3>Message Sent Successfully!</h3>
+            <p>Our team at Ceylonar B2B Solutions will review your requirements and get back to you within 24 hours.</p>
+            <button id="btn-close-modal" class="btn btn-primary">Done</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-container-link">
+                    <img src="ceylonar logo.png" alt="Ceylonar B2B Solutions Logo" class="header-logo-img">
+                    <div class="logo">
+                        <span class="logo-text"><span class="logo-accent">C</span>eylonar</span>
+                        <span class="logo-sub">B2B Solutions</span>
+                    </div>
+                </a>
+                <p class="footer-tagline">We provide everything you need to succeed.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-link-group">
+                    <h6>Company</h6>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="why-us.html">Why Ceylonar</a>
+                </div>
+                <div class="footer-link-group">
+                    <h6>Services</h6>
+                    <a href="services.html">AI Video Systems</a>
+                    <a href="services.html">Custom CRM/ERP</a>
+                    <a href="services.html">AIaaS & SaaS</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Ceylonar B2B Solutions. All rights reserved.</p>
+                <a href="#" class="btn-top" id="back-to-top" aria-label="Scroll to top">
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="logo-data.js"></script>
+    <script src="particle-logo.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Ceylonar B2B Solutions</title>
+    <meta name="description" content="Explore Ceylonar B2B Solutions core services: AI Video systems, customized software, CRM/ERP platforms, MVPs, SaaS architecture, and custom web builds.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="ceylonar logo.png">
+</head>
+<body>
+    <!-- Fixed Interactive Full-Screen Particle Background -->
+    <div class="fixed-background-container">
+        <canvas id="logo-canvas"></canvas>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container-link">
+                <img src="ceylonar logo.png" alt="Ceylonar B2B Solutions Logo" class="header-logo-img">
+                <div class="logo">
+                    <span class="logo-text"><span class="logo-accent">C</span>eylonar</span>
+                    <span class="logo-sub">B2B Solutions</span>
+                </div>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="calendar.html" class="nav-link">Media Calendar</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="why-us.html" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-glow">Get Started</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Details Section -->
+    <section class="section services-page-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge"><i data-lucide="cog"></i> Complete Capabilities</span>
+                <h1 class="section-title">Our <span class="gradient-text">B2B Core Offerings</span></h1>
+                <p class="section-subtitle">We design, build, and deploy custom tools optimized to accelerate your business pipelines.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: AI Video Creations -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="video"></i>
+                    </div>
+                    <h3 class="service-title">AI Video Creations</h3>
+                    <p class="service-description">
+                        Supercharge your social presence and marketing with programmatic AI video creation, complete with an automated Media Calendar scheduling dashboard.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle-2"></i> Auto-scripting & Voiceover</li>
+                        <li><i data-lucide="check-circle-2"></i> Dynamic video rendering</li>
+                        <li><i data-lucide="check-circle-2"></i> Auto-scheduling to platforms</li>
+                    </ul>
+                    <a href="calendar.html" class="service-link">Try Live Calendar Mockup <i data-lucide="arrow-right"></i></a>
+                </div>
+
+                <!-- Service 2: Software Solutions -->
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3 class="service-title">Software Solutions</h3>
+                    <p class="service-description">
+                        Robust, high-performance, and custom-engineered web applications, desktop systems, and integrations designed around your workflows.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle-2"></i> Custom enterprise architectures</li>
+                        <li><i data-lucide="check-circle-2"></i> API development & integration</li>
+                        <li><i data-lucide="check-circle-2"></i> High data security standards</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Custom Business Systems -->
+                <div class="service-card scroll-reveal delay-2">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <h3 class="service-title">Custom Business Systems</h3>
+                    <p class="service-description">
+                        Streamline your business operations with tailor-made ERPs, automated CRM platforms, and task execution workflows that reduce labor.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle-2"></i> Pipeline automation</li>
+                        <li><i data-lucide="check-circle-2"></i> Custom CRM & Inventory</li>
+                        <li><i data-lucide="check-circle-2"></i> Real-time analytics dashboards</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: MVP Development -->
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="rocket"></i>
+                    </div>
+                    <h3 class="service-title">MVP (Minimum Viable Product)</h3>
+                    <p class="service-description">
+                        Go from concept to a high-fidelity launchable product in weeks. We help startups validate their value proposition fast and build a robust foundation.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle-2"></i> Accelerated development</li>
+                        <li><i data-lucide="check-circle-2"></i> Sleek user experience design</li>
+                        <li><i data-lucide="check-circle-2"></i> Scalable architecture ready for v2</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5: AIaaS (AI as a Service) -->
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <h3 class="service-title">AIaaS (AI as a Service)</h3>
+                    <p class="service-description">
+                        Inject custom machine learning capabilities, tailored LLMs, smart search systems, and cognitive automation agents directly into your product.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle-2"></i> Custom agent & chat structures</li>
+                        <li><i data-lucide="check-circle-2"></i> Intelligent data processing</li>
+                        <li><i data-lucide="check-circle-2"></i> Custom LLM fine-tuning API</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6: SaaS Architecture -->
+                <div class="service-card scroll-reveal delay-2">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="cloud"></i>
+                    </div>
+                    <h3 class="service-title">SaaS Development</h3>
+                    <p class="service-description">
+                        Transform your business ideas into scalable multi-tenant SaaS products, complete with subscriptions, advanced dashboards, and hosting.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check-circle-2"></i> Stripe & payment gateway setup</li>
+                        <li><i data-lucide="check-circle-2"></i> Multi-tenant data structures</li>
+                        <li><i data-lucide="check-circle-2"></i> High-availability deployment</li>
+                    </ul>
+                </div>
+
+                <!-- Service 7: Customized Web Solutions -->
+                <div class="service-card service-card-full scroll-reveal">
+                    <div class="service-card-full-content">
+                        <div class="service-icon-wrapper">
+                            <i data-lucide="layout"></i>
+                        </div>
+                        <h3 class="service-title">User Customized Web Solutions</h3>
+                        <p class="service-description">
+                            Stunning, highly polished, and fully customized web portals that drive brand value and convert visitors into high-paying enterprise leads.
+                        </p>
+                        <div class="tags-container">
+                            <span class="tag">Bespoke UI/UX</span>
+                            <span class="tag">Pixel-Perfect Performance</span>
+                            <span class="tag">High-End Micro-interactions</span>
+                            <span class="tag">Fully Responsive Layouts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-container-link">
+                    <img src="ceylonar logo.png" alt="Ceylonar B2B Solutions Logo" class="header-logo-img">
+                    <div class="logo">
+                        <span class="logo-text"><span class="logo-accent">C</span>eylonar</span>
+                        <span class="logo-sub">B2B Solutions</span>
+                    </div>
+                </a>
+                <p class="footer-tagline">We provide everything you need to succeed.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-link-group">
+                    <h6>Company</h6>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="why-us.html">Why Ceylonar</a>
+                </div>
+                <div class="footer-link-group">
+                    <h6>Services</h6>
+                    <a href="services.html">AI Video Systems</a>
+                    <a href="services.html">Custom CRM/ERP</a>
+                    <a href="services.html">AIaaS & SaaS</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Ceylonar B2B Solutions. All rights reserved.</p>
+                <a href="#" class="btn-top" id="back-to-top" aria-label="Scroll to top">
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="logo-data.js"></script>
+    <script src="particle-logo.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

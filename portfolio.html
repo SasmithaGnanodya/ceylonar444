@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | Ceylonar B2B Solutions</title>
+    <meta name="description" content="View completed solutions by Ceylonar B2B Solutions, featuring Mangala Opticals, Care Drive Online, Yathesta, Saints Ceylon, and MC Motor Services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="ceylonar logo.png">
+</head>
+<body>
+    <!-- Fixed Interactive Full-Screen Particle Background -->
+    <div class="fixed-background-container">
+        <canvas id="logo-canvas"></canvas>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container-link">
+                <img src="ceylonar logo.png" alt="Ceylonar B2B Solutions Logo" class="header-logo-img">
+                <div class="logo">
+                    <span class="logo-text"><span class="logo-accent">C</span>eylonar</span>
+                    <span class="logo-sub">B2B Solutions</span>
+                </div>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="calendar.html" class="nav-link">Media Calendar</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="why-us.html" class="nav-link">Why Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-glow">Get Started</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Portfolio Grid Section -->
+    <section class="section portfolio-page-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="badge"><i data-lucide="briefcase"></i> Proven Case Records</span>
+                <h1 class="section-title">Solutions We've <span class="gradient-text">Provided</span></h1>
+                <p class="section-subtitle">A curated collection of production systems, digital storefronts, and tailored operational workflows engineered by our team.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Project 1: Mangala Opticals -->
+                <div class="service-card scroll-reveal">
+                    <div class="project-header">
+                        <span class="tag">E-Commerce & Retail</span>
+                    </div>
+                    <h3 class="service-title" style="margin-top: 1rem;">Mangala Opticals</h3>
+                    <p class="service-description">
+                        Bespoke optical catalog and medical appointment scheduling engine. Built with high performance load times, responsive framework scales, and streamlined frame selectors.
+                    </p>
+                    <div class="project-tech-tags" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                        <span class="tech-pill">B2C Retail</span>
+                        <span class="tech-pill">Booking Engine</span>
+                    </div>
+                    <a href="https://mangalaopticals.com" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                        <span>Visit Website</span>
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </div>
+
+                <!-- Project 2: Care Drive Online -->
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="project-header">
+                        <span class="tag">Logistics & Transport</span>
+                    </div>
+                    <h3 class="service-title" style="margin-top: 1rem;">Care Drive Online</h3>
+                    <p class="service-description">
+                        Custom dispatch, transport logistics portal, and digital booking system. Streamlines booking workflows and schedules driver allocations in real time.
+                    </p>
+                    <div class="project-tech-tags" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                        <span class="tech-pill">Operations CRM</span>
+                        <span class="tech-pill">Dispatch Portal</span>
+                    </div>
+                    <a href="https://caredriveonline.com" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                        <span>Visit Website</span>
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </div>
+
+                <!-- Project 3: Yathesta -->
+                <div class="service-card scroll-reveal delay-2">
+                    <div class="project-header">
+                        <span class="tag">Corporate SaaS</span>
+                    </div>
+                    <h3 class="service-title" style="margin-top: 1rem;">Yathesta</h3>
+                    <p class="service-description">
+                        Tailored business automation platform and multi-tier corporate software interface built to optimize cross-department productivity and file shares.
+                    </p>
+                    <div class="project-tech-tags" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                        <span class="tech-pill">B2B SaaS</span>
+                        <span class="tech-pill">Custom ERP</span>
+                    </div>
+                    <a href="https://yathesta.com" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                        <span>Visit Website</span>
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </div>
+
+                <!-- Project 4: Saints Ceylon -->
+                <div class="service-card scroll-reveal">
+                    <div class="project-header">
+                        <span class="tag">Luxury Brand Retail</span>
+                    </div>
+                    <h3 class="service-title" style="margin-top: 1rem;">Saints Ceylon</h3>
+                    <p class="service-description">
+                        A premium luxury e-commerce experience designed for organic lifestyle exports. Focuses on storytelling UI, smooth animations, and optimized checkouts.
+                    </p>
+                    <div class="project-tech-tags" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                        <span class="tech-pill">Global Payments</span>
+                        <span class="tech-pill">Storytelling UX</span>
+                    </div>
+                    <a href="https://saintsceylon.com" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                        <span>Visit Website</span>
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </div>
+
+                <!-- Project 5: MC Motor Services -->
+                <div class="service-card scroll-reveal delay-1">
+                    <div class="project-header">
+                        <span class="tag">Automotive & Booking</span>
+                    </div>
+                    <h3 class="service-title" style="margin-top: 1rem;">MC Motor Services</h3>
+                    <p class="service-description">
+                        Interactive booking panel, work order management portal, and auto diagnostics scheduling application tailored for auto repair services.
+                    </p>
+                    <div class="project-tech-tags" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                        <span class="tech-pill">Auto Scheduler</span>
+                        <span class="tech-pill">Order CRM</span>
+                    </div>
+                    <a href="https://mcmotorservices.com" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                        <span>Visit Website</span>
+                        <i data-lucide="external-link"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo-container-link">
+                    <img src="ceylonar logo.png" alt="Ceylonar B2B Solutions Logo" class="header-logo-img">
+                    <div class="logo">
+                        <span class="logo-text"><span class="logo-accent">C</span>eylonar</span>
+                        <span class="logo-sub">B2B Solutions</span>
+                    </div>
+                </a>
+                <p class="footer-tagline">We provide everything you need to succeed.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-link-group">
+                    <h6>Company</h6>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="why-us.html">Why Ceylonar</a>
+                </div>
+                <div class="footer-link-group">
+                    <h6>Services</h6>
+                    <a href="services.html">AI Video Systems</a>
+                    <a href="services.html">Custom CRM/ERP</a>
+                    <a href="services.html">AIaaS & SaaS</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Ceylonar B2B Solutions. All rights reserved.</p>
+                <a href="#" class="btn-top" id="back-to-top" aria-label="Scroll to top">
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="logo-data.js"></script>
+    <script src="particle-logo.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
